@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>지금탐험 - 도시 일기</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=4a1cfe26a065a459b3e557697fefa55a&libraries=services&autoload=false"></script>
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <h1>지금탐험</h1>
+      <div class="sub">현재 위치 · 시간 · 날씨 · 이동기록 · 도시일기</div>
+    </header>
+
+    <div class="card" id="statusCard">
+      📍 현재 위치 확인 전<br>
+      🕘 현재 시간 확인 전<br>
+      🌤 날씨 확인 전<br>
+      🧭 상황 판단 전
+    </div>
+
+    <div id="map">
+      현재 상황 확인을 누르면<br>
+      위치와 날씨를 불러옵니다
+    </div>
+
+    <div class="buttons">
+      <button class="primary" onclick="startSituation()">현재 상황 확인</button>
+      <button class="secondary" onclick="stopTracking()">탐험 종료</button>
+      <button class="secondary wide" onclick="generateDiary()">오늘의 일기 생성</button>
+      <button class="secondary wide" onclick="downloadRecord()">기록 파일 저장</button>
+      <button class="secondary wide" onclick="resetAll()">기록 초기화</button>
+    </div>
+
+    <div class="section-title">지금 추천 행동</div>
+    <div class="chips" id="actionChips">
+      <button class="chip">상황 확인 전</button>
+    </div>
+
+    <div class="section-title">주변 추천 장소</div>
+    <div class="list" id="placeList">
+      <div class="place">
+        <h3>아직 추천 장소가 없습니다</h3>
+        <p>현재 상황 확인을 누르면 시간과 날씨에 맞춰 주변 장소를 추천합니다.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>탐험 기록</strong>
+      <div id="recordBox" class="small">
+        이동거리 0m · 이동시간 0분 · 머문시간 0분
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>상태 로그</strong>
+      <div id="logBox" class="small">
+        대기 중입니다.
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>오늘의 도시 일기</strong>
+      <textarea id="diaryText" placeholder="오늘의 탐험 일기가 여기에 생성됩니다."></textarea>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

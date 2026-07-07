@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f0f14;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.app {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #111118;
+  padding-bottom: 30px;
+}
+
+header {
+  padding: 20px 16px 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.sub {
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.card {
+  margin: 14px 16px;
+  padding: 16px;
+  background: #232232;
+  border-radius: 18px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.card strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+#map {
+  width: 100%;
+  height: 360px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  text-align: center;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px 16px;
+}
+
+button {
+  border: none;
+  border-radius: 15px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary {
+  background: #7c5cff;
+  color: white;
+}
+
+.secondary {
+  background: #343445;
+  color: white;
+}
+
+.wide {
+  grid-column: span 2;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 0 16px 8px;
+}
+
+.chip {
+  white-space: nowrap;
+  background: #2b2b3a;
+  color: #fff;
+  padding: 10px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.section-title {
+  padding: 14px 16px 6px;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.list {
+  margin: 0 16px 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.place {
+  background: #1e1e29;
+  border-radius: 16px;
+  padding: 14px;
+}
+
+.place h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.place p {
+  margin: 4px 0;
+  color: #bbb;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+textarea {
+  width: 100%;
+  min-height: 190px;
+  border: none;
+  border-radius: 16px;
+  background: #181822;
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+.small {
+  color: #aaa;
+  font-size: 13px;
+  word-break: break-all;
+}
